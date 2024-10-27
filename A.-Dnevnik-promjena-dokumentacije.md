@@ -1,6 +1,8 @@
+
+
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
+|  0.1 | Napravljen predložak za dokumentaciju |Ante Mrkonjić| 27.10.2024 |
 |  0.2 |                       |         |            |
 |      |                       |         |            |
 
