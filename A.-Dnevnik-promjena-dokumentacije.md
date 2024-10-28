@@ -3,8 +3,10 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak za dokumentaciju |Ante Mrkonjić| 27.10.2024 |
-|  0.2 |                       |         |            |
-|      |                       |         |            |
+|  0.2 | Određeni dionici/aktori                   |Bruno Jurakić, Antun Požgaj       |   28.10.2024         |
+|   0.2   |    Određeni funkcionalni i nefunkcionalni zahtjevi                   |   Petar Kapec, Ante Mrkonjić      |  28.10.2024          |
+|  0.2 | Napravljen opis projektnog zadatka | Petra Predrijevac, Marta Horvat, Klara Zaninović | 28.10.2024|
+
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
