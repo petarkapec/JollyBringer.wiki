@@ -7,6 +7,7 @@
 |   0.2   |    Određeni funkcionalni i nefunkcionalni zahtjevi                   |   Petar Kapec, Ante Mrkonjić      |  28.10.2024.          |
 |  0.2 | Napravljen opis projektnog zadatka | Petra Predrijevac, Marta Horvat, Klara Zaninović | 28.10.2024|
 | 0.2 | Ažuriran prikaz aktivnosti grupe | Marta Horvat | 30.10.2024. |
+| 0.2 | Ispravljeni funkcijski i nefunkcijski zahtjevi | Ante Mrkonjić | 31.10.2024. |
 
 
 
