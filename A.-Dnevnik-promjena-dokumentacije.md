@@ -8,7 +8,7 @@
 |  0.2 | Napravljen opis projektnog zadatka | Petra Predrijevac, Marta Horvat, Klara Zaninović | 28.10.2024|
 | 0.2 | Ažuriran prikaz aktivnosti grupe | Marta Horvat | 30.10.2024. |
 | 0.2 | Ispravljeni funkcijski i nefunkcijski zahtjevi | Ante Mrkonjić | 31.10.2024. |
-
+| 0.2 | Dodani opisi obraaza uporabe, dodane .asta datoteke dijagrama u repozitorij| Ante Mrkonjić | 4.11.2024. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
