@@ -9,8 +9,7 @@
 | 0.2 | Ažuriran prikaz aktivnosti grupe | Marta Horvat | 30.10.2024. |
 | 0.2 | Ispravljeni funkcijski i nefunkcijski zahtjevi | Ante Mrkonjić | 31.10.2024. |
 | 0.2 | Dodani opisi obraaza uporabe, dodane .asta datoteke dijagrama u repozitorij| Ante Mrkonjić | 4.11.2024. |
-
-
+| 0.2 | Dodane slike UML dijagrama u reozitorij i na wiki| Ante Mrkonjić | 5.11.2024. |
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
 > Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
