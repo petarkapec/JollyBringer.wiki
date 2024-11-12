@@ -12,6 +12,7 @@
 | 0.2 | Dodane slike UML dijagrama u repozitorij i na wiki| Ante Mrkonjić | 5.11.2024. |
 | 0.2 | Dodane slike sekvencijskih dijagrama u repozitorij i na wiki| Petra Predrijevac| 8.11.2024. |
 | 0.2 | Dodane slike dijagrama baze podataka u repozitorij i na wiki| Antun Požgaj| 11.11.2024. |
+| 0.2 | Dodani opisi sekvencijskih dijagrama na wiki| Petra Predrijevac | 12.11.2024. |
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
 > Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
