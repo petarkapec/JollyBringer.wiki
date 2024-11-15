@@ -15,6 +15,7 @@
 | 0.2 | Dodane slike dijagrama baze podataka u repozitorij i na wiki| Antun Požgaj| 11.11.2024. |
 | 0.2 | Dodani opisi sekvencijskih dijagrama na wiki| Petra Predrijevac | 12.11.2024. |
 | 0.2 | Ispravljeni dijagram obrazaca uporabe za kritične sustave i integracije| Klara Zaninović | 12.11.2024. |
+| 0.2 | Ažurirana baza podataka - dodana tablica Role| Antun Požgaj| 12.11.2024. |
 | 0.2 | Ispravljeni dijagrami obrazaca uporabe za ključne funkcionalnosti| Klara Zaninović | 14.11.2024. |
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
