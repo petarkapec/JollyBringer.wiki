@@ -18,6 +18,7 @@
 | 0.2 | Ažurirana baza podataka - dodana tablica Role| Antun Požgaj| 12.11.2024. |
 | 0.2 | Ispravljeni dijagrami obrazaca uporabe za ključne funkcionalnosti| Klara Zaninović | 14.11.2024. |
 | 0.2 | Dodan opis arhitekture sustava | Antun Požgaj | 15.11.2024. |
+| 0.2 | Dodan dijagram razreda i opis dijagrama | Klara Zaninović| 15.11.2024. |
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
 > Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
