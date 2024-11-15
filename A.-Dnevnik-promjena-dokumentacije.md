@@ -20,7 +20,6 @@
 | 0.2 | Dodan opis arhitekture sustava | Antun Požgaj | 15.11.2024. |
 | 0.2 | Dodan dijagram razreda i opis dijagrama | Klara Zaninović| 15.11.2024. |
 | 0.2 | Dodane nove slike dijagrama baze podataka u repozitorij i na wiki | Marta Horvat | 15.11.2024  |
-| 0.2 | Dodani novi ER dijagram, Relacijski dijagram i novi SQL | Marta Horvat | 15.11.2024  |
 | 0.2 | Prepravljen i dodan novi opis tablica baze podataka | Marta Horvat | 15.11.2024  |
 | 0.2 | Ažuriran prikaz aktivnosti grupe | Marta Horvat | 15.11.2024. |
 
