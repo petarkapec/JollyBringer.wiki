@@ -22,7 +22,8 @@
 | 0.2 | Dodane nove slike dijagrama baze podataka u repozitorij i na wiki | Marta Horvat | 15.11.2024  |
 | 0.2 | Prepravljen i dodan novi opis tablica baze podataka | Marta Horvat | 15.11.2024  |
 | 0.2 | Ažuriran prikaz aktivnosti grupe | Marta Horvat | 15.11.2024. |
-| 0.2 | Ispravlejni dijagrami poglavlja 3 | Ante Mrkonjić | 15.11.2024. |
+| 0.2 | Ispravljeni dijagrami poglavlja 3 | Ante Mrkonjić | 15.11.2024. |
+| 0.2 | Ispravljena struktura wiki-ja | Ante Mrkonjić | 18.12.2024. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
