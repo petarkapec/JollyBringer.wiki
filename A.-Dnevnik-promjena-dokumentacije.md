@@ -25,6 +25,8 @@
 | 0.2 | Ispravljeni dijagrami poglavlja 3 | Ante Mrkonjić | 15.11.2024. |
 | 0.2 | Ispravljena struktura wiki-ja | Ante Mrkonjić | 18.12.2024. |
 | 0.2 | Ispravljene pravopisne pogreške | Ante Mrkonjić | 24.12.2024. |
+| 0.2 | Dodana skica arhitekture sustava| Petra Predrijevac | 31.12.2024. |
+| 0.2 | Ispravljena struktura wiki-ja| Ante Mrkonjić | 31.12.2024. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
