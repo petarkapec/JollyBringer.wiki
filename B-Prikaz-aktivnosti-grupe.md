@@ -101,8 +101,6 @@
 
 _**Kontinuirano osvježavanje**_
 
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
 * Upravljanje projektom Ante Mrkonjić 10
 * Opis projektnog zadatka Klara Zaninović 1 Petra Predrijevac 1 Marta Horvat 1
@@ -140,8 +138,6 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+Izrada ove aplikacije bio nam je zahtjevni zadatak, pogotovo jer nam je većini ovo bio prvi susret s takvim zadatkom, ali smo također puno naučili iz nje. Uz tehnički aspekt naučenog, puno smo naučili o radu u timu. Unatoč tome što se većina nas nije znala od prije, jako smo dobro surađivali i slagali se. Problemi koje smo imali su bili tehničkog tipa, npr. kod deploya. Takve smo probleme na kraju uspjeli riješiti velikim trudom i uz pomoć asistenta. Vjerujemo da će nam ono što smo naučili tijekom izrade ovog projekta puno koristiti.
 
 
