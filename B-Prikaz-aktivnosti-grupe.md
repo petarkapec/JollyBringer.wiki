@@ -41,6 +41,33 @@
 > * dogovor o metodologiji testiranja aplikacije nakon deploymenta
 > * završna provjera dokumentacije (arhitektura, dizajn sustava, baze podataka)
 
+6. sastanak
+* Datum: 10. prosinca 2024.
+* Prisustvovali: A. Mrkonjić, A. Požgaj, P. Kapec, P. Predrijevac
+* Teme sastanka:
+> * dogovor o daljnjem radu na aplikaciji
+> * podjela posla izrade dijagrama
+
+7. sastanak
+* Datum: 7. siječnja 2025.
+* Prisustvovali: A. Mrkonjić, B. Jurakić, A. Požgaj, P. Predrijevac, M. Horvat, K. Zaninović
+* Teme sastanka:
+> * međusobno objašnjavanje dijelova koda
+> * raspodjela poslova za daljnji rad
+> * skupljanje pitanja za asistenticu
+
+8. sastanak
+* Datum: 14. siječnja 2025.
+* Prisustvovali: A. Mrkonjić, B. Jurakić, A. Požgaj, P. Kapec, P. Predrijevac, M. Horvat, K. Zaninović
+* Teme sastanka:
+> * zajednička provjera rada aplikacije
+> * dogovor o potrebnim izmjenama u izgledu i funkcionalnostima aplikacije
+> * dogovor o popravljanju dokumentacije
+
+
+
+
+
 
 
 
