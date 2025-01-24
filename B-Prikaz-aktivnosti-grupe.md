@@ -111,7 +111,7 @@
 * Baza podataka Marta Horvat 4 Antun Požgaj 5
 * Dijagram razreda Klara Zaninović 2
 * Dijagram stanja Petra Predrijevac 3
-* Dijagram aktivnosti
+* Dijagram aktivnosti Klara Zaninović 2
 * Dijagram komponenti Marta Horvat 3
 * Korištene tehnologije i alati
 * Ispitivanje programskog rješenja
