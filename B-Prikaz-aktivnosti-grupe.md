@@ -97,7 +97,7 @@
 |7.| deployment | B. Jurakić | Završeno |
 |7.| deployment | P. Kapec | Završeno|
 |8.| UML dijagrami | P. Predrijevac, K. Zaninović, M. Horvat | Završeno|
-|13.| dovršavanje dokumentacije | P. Predrijevac, K. Zaninović, M. Horvat | Završeno|
+|13.| dovršavanje aplikacije i dokumentacije | P. Predrijevac, K. Zaninović, M. Horvat | Završeno|
 
 
 # Tablica aktivnosti
