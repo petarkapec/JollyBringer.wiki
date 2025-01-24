@@ -122,7 +122,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 * Dijagram razmještaja
 * Upute za puštanje u pogon Bruno Jurakić 1
 * Dnevnik sastajanja Marta Horvat 2 Petra Predrijevac 1
-* Zaključak i budući rad
+* Zaključak i budući rad Marta Horvat 1
 * Popis literature
 * Dodatne stavke kako ste podijelili
 * izradu aplikacije Ante Mrkonjić 50 Petar Kapec 50 Bruno Jurakić 50
