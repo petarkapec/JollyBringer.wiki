@@ -116,8 +116,8 @@
 * Dijagram stanja Petra Predrijevac 3
 * Dijagram aktivnosti Klara Zaninović 2
 * Dijagram komponenti Marta Horvat 3
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
+* Korištene tehnologije i alati Ante Mrkonjić Antun Požgaj 1
+* Ispitivanje programskog rješenja Ante Mrkonjić Antun Požgaj 2
 * Dijagram razmještaja Marta Horvat 1
 * Upute za puštanje u pogon Bruno Jurakić 1
 * Dnevnik sastajanja Marta Horvat 2 Petra Predrijevac 1
@@ -127,7 +127,7 @@
 * izradu aplikacije Ante Mrkonjić 50 Petar Kapec 50 Bruno Jurakić 50
 * izrada baze podataka Ante Mrkonjić 3 
 * spajanje s bazom podataka Ante Mrkonjić 3 
-* izrada prezentacije
+* izrada prezentacije Petra Predrijevac 3
 
 
 # Dijagram pregleda promjena 
