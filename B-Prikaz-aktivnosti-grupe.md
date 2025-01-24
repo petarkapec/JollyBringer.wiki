@@ -121,7 +121,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 * Ispitivanje programskog rješenja
 * Dijagram razmještaja
 * Upute za puštanje u pogon Bruno Jurakić 1
-* Dnevnik sastajanja Marta Horvat 2
+* Dnevnik sastajanja Marta Horvat 2 Petra Predrijevac 1
 * Zaključak i budući rad
 * Popis literature
 * Dodatne stavke kako ste podijelili
