@@ -116,10 +116,10 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 * Dijagram razreda Klara Zaninović 2
 * Dijagram stanja Petra Predrijevac 3
 * Dijagram aktivnosti
-* Dijagram komponenti
+* Dijagram komponenti Marta Horvat 3
 * Korištene tehnologije i alati
 * Ispitivanje programskog rješenja
-* Dijagram razmještaja
+* Dijagram razmještaja Marta Horvat 1
 * Upute za puštanje u pogon Bruno Jurakić 1
 * Dnevnik sastajanja Marta Horvat 2 Petra Predrijevac 1
 * Zaključak i budući rad Marta Horvat 1
