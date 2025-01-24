@@ -31,6 +31,6 @@
 | 0.2 | Dodane slike dijagrama aktivnosti u repozirotij i na wiki| Klara Zaninović| 5.1.2025. |
 | 0.2 | Dodane slike dijagrama komp. i razmještaja u repozitorij i na wiki| Marta Horvat| 8.1.2025. |
 | 0.2 | Napisan zaključak i budući rad| Marta Horvat| 24.1.2025. |
-| 0.2 | Ažurirana dokumentacija baze podataka i dodani dijagrami i slike| Marta Horvat| 24.1.2025. |
+| 0.2 | Ažurirana dokumentacija baze podataka i dodani dijagrami i slike, ažuriran dijagram komponenti| Marta Horvat| 24.1.2025. |
 | 0.2 | Prikaz aktivnosti grupe| Petra Predrijevac| 24.1.2025. |
 
