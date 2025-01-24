@@ -95,7 +95,10 @@
 |7.| sređivanje dokumentacije - arhitektura i dizajn sustava | A. Mrkonjić, K. Zaninović, P. Predrijevac, A. Požgaj, M. Horvat | Završeno |
 |7.| rest api integracija s backendom | B. Jurakić | Završeno |
 |7.| deployment | B. Jurakić | Završeno |
-|7.| deployment | P. Kapec | U tijeku|
+|7.| deployment | P. Kapec | Završeno|
+|8.| UML dijagrami | P. Predrijevac, K. Zaninović, M. Horvat | Završeno|
+|13.| dovršavanje dokumentacije | P. Predrijevac, K. Zaninović, M. Horvat | Završeno|
+
 
 # Tablica aktivnosti
 
