@@ -87,7 +87,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 * Arhitektura i dizajn sustava Marta Horvat 4 Antun Požgaj 5
 * Baza podataka Marta Horvat 4 Antun Požgaj 5
 * Dijagram razreda Klara Zaninović 2
-* Dijagram stanja
+* Dijagram stanja Petra Predrijevac 3
 * Dijagram aktivnosti
 * Dijagram komponenti
 * Korištene tehnologije i alati
