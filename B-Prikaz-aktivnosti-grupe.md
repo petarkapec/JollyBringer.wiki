@@ -114,7 +114,7 @@
 * Dijagram razreda Klara Zaninović 2
 * Dijagram stanja Petra Predrijevac 3
 * Dijagram aktivnosti Klara Zaninović 2
-* Dijagram komponenti Marta Horvat 3
+* Dijagram komponenti Marta Horvat 4
 * Korištene tehnologije i alati Ante Mrkonjić Antun Požgaj 1
 * Ispitivanje programskog rješenja Ante Mrkonjić Antun Požgaj 2
 * Dijagram razmještaja Marta Horvat 1
