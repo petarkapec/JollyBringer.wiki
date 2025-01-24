@@ -107,8 +107,8 @@
 * Dijagram obrazaca Ante Mrkonjić 4 Klara Zaninović 1
 * Sekvencijski dijagrami Petra Predrijevac 5
 * Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava Marta Horvat 4 Antun Požgaj 5
-* Baza podataka Marta Horvat 4 Antun Požgaj 5
+* Arhitektura i dizajn sustava Marta Horvat 5 Antun Požgaj 5
+* Baza podataka Marta Horvat 5 Antun Požgaj 5
 * Dijagram razreda Klara Zaninović 2
 * Dijagram stanja Petra Predrijevac 3
 * Dijagram aktivnosti Klara Zaninović 2
