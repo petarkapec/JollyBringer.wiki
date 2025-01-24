@@ -109,7 +109,6 @@
 * Opis pojedinih obrazaca Ante Mrkonjić 2 Klara Zaninović 1 Petra Predrijevac 1
 * Dijagram obrazaca Ante Mrkonjić 4 Klara Zaninović 1
 * Sekvencijski dijagrami Petra Predrijevac 5
-* Opis ostalih zahtjeva
 * Arhitektura i dizajn sustava Marta Horvat 5 Antun Požgaj 5
 * Baza podataka Marta Horvat 5 Antun Požgaj 5
 * Dijagram razreda Klara Zaninović 2
@@ -123,7 +122,6 @@
 * Dnevnik sastajanja Marta Horvat 2 Petra Predrijevac 1
 * Zaključak i budući rad Marta Horvat 1
 * Popis literature
-* Dodatne stavke kako ste podijelili
 * izradu aplikacije Ante Mrkonjić 50 Petar Kapec 50 Bruno Jurakić 50
 * izrada baze podataka Ante Mrkonjić 3 
 * spajanje s bazom podataka Ante Mrkonjić 3 
