@@ -29,6 +29,7 @@
 | 0.2 | Ispravljena struktura wiki-ja| Ante Mrkonjić | 31.12.2024. |
 | 0.2 | Dodane slike dijagrama stanja u repozitorij i na wiki| Petra Predrijevac| 3.1.2025. |
 | 0.2 | Dodane slike dijagrama komp. i razmještaja u repozitorij i na wiki| Marta Horvat| 8.1.2025. |
+| 0.2 | Napisan zaključak i budući rad| Marta Horvat| 24.1.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
