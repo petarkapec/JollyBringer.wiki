@@ -99,8 +99,6 @@
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
-
 
 * Upravljanje projektom Ante Mrkonjić 10
 * Opis projektnog zadatka Klara Zaninović 1 Petra Predrijevac 1 Marta Horvat 1
