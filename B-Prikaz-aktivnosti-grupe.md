@@ -136,6 +136,6 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-Izrada ove aplikacije bio nam je zahtjevni zadatak, pogotovo jer nam je većini ovo bio prvi susret s takvim zadatkom, ali smo također puno naučili iz nje. Uz tehnički aspekt naučenog, puno smo naučili o radu u timu. Unatoč tome što se većina nas nije znala od prije, jako smo dobro surađivali i slagali se. Problemi koje smo imali su bili tehničkog tipa, npr. kod deploya. Takve smo probleme na kraju uspjeli riješiti velikim trudom i uz pomoć asistenta. Vjerujemo da će nam ono što smo naučili tijekom izrade ovog projekta puno koristiti.
+Izrada ove aplikacije bilo je zahtjevno, pogotovo jer nam je većini ovo bio prvi susret s takvim zadatkom, ali smo također puno naučili iz nje. Uz tehnički aspekt naučenog, puno smo naučili o radu u timu. Unatoč tome što se većina nas nije znala od prije, jako smo dobro surađivali i slagali se. Problemi koje smo imali su bili tehničkog tipa, npr. kod deploya. Takve smo probleme na kraju uspjeli riješiti velikim trudom i uz pomoć asistenta. Vjerujemo da će nam ono što smo naučili tijekom izrade ovog projekta puno koristiti.
 
 
